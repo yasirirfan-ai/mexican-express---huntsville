@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexican Express | Huntsville, AL</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .hidden {
+            display: none !important;
+        }
+
+        .md-hidden {
+            display: block;
+        }
+
+        @media(min-width: 768px) {
+            .md-hidden {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">MEXICAN EXPRESS</a>
+
+            <div class="nav-links">
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn btn-primary">Order Online</button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-btn" class="md-hidden"
+                style="background:none; border:none; color: white; cursor: pointer;">
+                <i data-lucide="menu" width="28" height="28"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden"
+        style="position: fixed; inset: 0; background: white; z-index: 2000; padding: 2rem;">
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 2rem;">
+            <button id="close-menu-btn" style="background:none; border:none; cursor: pointer;">
+                <i data-lucide="x" width="32" height="32"></i>
+            </button>
+        </div>
+        <div
+            style="display: flex; flex-direction: column; gap: 2rem; text-align: center; font-size: 1.5rem; font-weight: bold;">
+            <a href="#gallery" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Gallery</a>
+            <a href="#menu" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Menu</a>
+            <a href="#reviews" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Reviews</a>
+            <a href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+            <button class="btn btn-primary" style="margin-top: 2rem;">Order Online</button>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1920&auto=format&fit=crop"
+                alt="Mexican Feast">
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">Serving Huntsville for 38 Years</div>
+            <h1 class="hero-title">Simply the <span class="text-primary">Best</span><br>Take-Out Mexican.</h1>
+            <p class="hero-desc">Fresh, consistent, and affordable. Since the mid-80s, we've been Huntsville's favorite
+                spot for authentic Mexican flavors.</p>
+            <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+                <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+                <a href="#contact" class="btn btn-outline">Find Us</a>
+            </div>
+        </div>
+        <div style="position: absolute; bottom: 2rem; color: white; animation: bounce 2s infinite;">
+            <i data-lucide="chevron-right" style="transform: rotate(90deg);" width="32"></i>
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section section-bg-white">
+        <div class="container">
+            <div class="section-heading">
+                <h2 class="section-title">From Our Kitchen</h2>
+                <p class="section-subtitle">Everything we serve is cooked to perfection. Take a look at some of our most
+                    popular dishes.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800"
+                        class="gallery-img" alt="Tacos">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Street Tacos</p>
+                    </div>
+                </div>
+                <!-- More items -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=800"
+                        class="gallery-img" alt="Burrito">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Signature Burritos</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=800" class="gallery-img"
+                        alt="Fajitas">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Steak Fajitas</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534352956279-b4238ad747e4?q=80&w=800"
+                        class="gallery-img" alt="Enchiladas">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Red Sauce Enchiladas</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513456852971-30c0b81c9d23?q=80&w=800"
+                        class="gallery-img" alt="Nachos">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Express Nachos</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1615870574844-c5862d5a3997?q=80&w=800"
+                        class="gallery-img" alt="Guacamole">
+                    <div class="gallery-overlay">
+                        <p class="gallery-text">Fresh Guacamole</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section section-bg-light">
+        <div class="container">
+            <div class="section-heading">
+                <h2 class="section-title">The Comprehensive Menu</h2>
+                <p class="section-subtitle">From light starters to our massive signature burritos, we have something for
+                    every Mexican food lover.</p>
+                <div class="divider"></div>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="Appetizers">Appetizers</button>
+                <button class="filter-btn" data-category="Main Entrees">Main Entrees</button>
+                <button class="filter-btn" data-category="Specialty Plates">Specialty Plates</button>
+                <button class="filter-btn" data-category="Refreshments">Refreshments</button>
+                <button class="filter-btn" data-category="Desserts">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-card" data-category="Appetizers">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1599974590229-81bc7e16306c?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Queso Fundido</h3><span class="menu-price">$8.50</span>
+                        </div>
+                        <p class="menu-desc">Melted Oaxaca cheese with spicy chorizo, served with warm house-made flour
+                            tortillas.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart" size="16"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Appetizers">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1513456852971-30c0b81c9d23?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Express Nachos</h3><span class="menu-price">$9.25</span>
+                        </div>
+                        <p class="menu-desc">Crispy corn chips topped with beans, melted cheese, jalapeños, and fresh
+                            pico de gallo.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+
+                <!-- Main Entrees -->
+                <div class="menu-card" data-category="Main Entrees" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Street Taco Trio</h3><span class="menu-price">$10.50</span>
+                        </div>
+                        <p class="menu-desc">Choice of Al Pastor, Carne Asada, or Pollo. Served with fresh cilantro,
+                            onions, and lime.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Main Entrees" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Monster Burrito</h3><span class="menu-price">$11.95</span>
+                        </div>
+                        <p class="menu-desc">Massive flour tortilla stuffed with rice, beans, choice of meat, and our
+                            secret salsa.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Main Entrees" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1513456852971-30c0b81c9d23?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Taco Salad</h3><span class="menu-price">$11.50</span>
+                        </div>
+                        <p class="menu-desc">Crispy flour tortilla bowl filled with lettuce, beans, cheese, sour cream,
+                            guacamole, and choice of meat.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+
+                <!-- Specialty Plates -->
+                <div class="menu-card" data-category="Specialty Plates" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1534352956279-b4238ad747e4?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Classic Enchilada Plate</h3><span class="menu-price">$13.50</span>
+                        </div>
+                        <p class="menu-desc">Three corn tortillas rolled with your choice of beef or cheese, smothered
+                            in red guajillo sauce.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Specialty Plates" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=800" class="menu-img">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Steak Fajita Skillet</h3><span class="menu-price">$16.95</span>
+                        </div>
+                        <p class="menu-desc">Sizzling steak with bell peppers and onions. Served with rice, beans, and
+                            fresh guacamole.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Specialty Plates" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=800" class="menu-img">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Carne Asada</h3><span class="menu-price">$15.95</span>
+                        </div>
+                        <p class="menu-desc">Tender grilled steak served with rice, beans, warm tortillas, and pico de
+                            gallo.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+
+                <!-- Refreshments -->
+                <div class="menu-card" data-category="Refreshments" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1582169542910-6c183c0c3b1b?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Horchata</h3><span class="menu-price">$3.25</span>
+                        </div>
+                        <p class="menu-desc">Traditional sweet rice milk flavored with cinnamon and vanilla. Refreshed
+                            daily.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Refreshments" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1543254050-a9792040015b?q=80&w=800" class="menu-img">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Jarritos Soda</h3><span class="menu-price">$2.75</span>
+                        </div>
+                        <p class="menu-desc">Classic Mexican fruit soda. Available in Mandarin, Pineapple, and Lime.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="Refreshments" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1543254050-a9792040015b?q=80&w=800" class="menu-img">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">House Margarita</h3><span class="menu-price">$8.50</span>
+                        </div>
+                        <p class="menu-desc">Signature blend of tequila, triple sec, and fresh lime juice. On the rocks
+                            or frozen.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card" data-category="Desserts" style="display:none;">
+                    <div class="menu-img-wrapper"><img
+                            src="https://images.unsplash.com/photo-1582169542910-6c183c0c3b1b?q=80&w=800"
+                            class="menu-img"></div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Churros</h3><span class="menu-price">$5.95</span>
+                        </div>
+                        <p class="menu-desc">Fried dough pastry dusted with cinnamon sugar and served with chocolate
+                            dipping sauce.</p>
+                        <button class="order-btn"><i data-lucide="shopping-cart"></i> ORDER NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section section-bg-orange">
+        <div class="container">
+            <div class="section-heading">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div style="position: absolute; top: 1.5rem; right: 2rem; color: #ffedd5;"><i data-lucide="quote"
+                            width="48"></i></div>
+                    <div style="display:flex; color:#eab308; margin-bottom:1rem;">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i>
+                        <span
+                            style="color:#a8a29e; font-size:0.8rem; margin-left:0.5rem; line-height:24px;">09/28/2016</span>
+                    </div>
+                    <h4 style="font-weight:700; margin-bottom:0.5rem; font-family: var(--font-heading);">Simply the Best
+                    </h4>
+                    <p style="color:#57534e; font-style:italic; margin-bottom:2rem;">"Simply the best in take out
+                        Mexican Food in my area, since mid 80's always fresh and consistent flavor. Absolutely my
+                        favorite !!!"</p>
+                    <div
+                        style="margin-top:auto; padding-top:1rem; border-top:1px solid #f5f5f4; display:flex; align-items:center;">
+                        <div class="review-author-avatar" style="margin-right:1rem;">D</div>
+                        <div><b>Decatur L.</b>
+                            <div style="font-size:0.7rem; color:#a8a29e; text-transform:uppercase;">Verified Customer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Duplicate for layout -->
+                <div class="review-card">
+                    <div style="position: absolute; top: 1.5rem; right: 2rem; color: #ffedd5;"><i data-lucide="quote"
+                            width="48"></i></div>
+                    <div style="display:flex; color:#eab308; margin-bottom:1rem;">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p style="color:#57534e; font-style:italic; margin-bottom:2rem;">"They have the best Mexican food in
+                        town. The food is always cooked to perfection and taste great. Well worth the Money."</p>
+                    <div
+                        style="margin-top:auto; padding-top:1rem; border-top:1px solid #f5f5f4; display:flex; align-items:center;">
+                        <div class="review-author-avatar" style="margin-right:1rem;">N</div>
+                        <div><b>Nathan L.</b>
+                            <div style="font-size:0.7rem; color:#a8a29e; text-transform:uppercase;">Verified Customer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div style="position: absolute; top: 1.5rem; right: 2rem; color: #ffedd5;"><i data-lucide="quote"
+                            width="48"></i></div>
+                    <div style="display:flex; color:#eab308; margin-bottom:1rem;">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i
+                            data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p style="color:#57534e; font-style:italic; margin-bottom:2rem;">"The most consistent and delicious
+                        takeout in the Huntsville area. We have been coming here for years!"</p>
+                    <div
+                        style="margin-top:auto; padding-top:1rem; border-top:1px solid #f5f5f4; display:flex; align-items:center;">
+                        <div class="review-author-avatar" style="margin-right:1rem;">A</div>
+                        <div><b>acsystems</b>
+                            <div style="font-size:0.7rem; color:#a8a29e; text-transform:uppercase;">Verified Customer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-bg-dark">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2 style="font-size:3rem; margin-bottom:1.5rem; color:white;">Get In Touch</h2>
+                    <p style="color:#a8a29e; margin-bottom:3rem;">We are primarily a take-out service. Hot and fresh.
+                    </p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4 style="color:white; font-weight:bold;">Address</h4>
+                            <p style="color:#a8a29e;">3228D Bob Wallace Ave SW<br>Huntsville, AL 35805</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4 style="color:white; font-weight:bold;">Phone</h4>
+                            <p style="color:#a8a29e;">(256) 533-7000</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h4 style="color:white; font-weight:bold;">Hours</h4>
+                            <p style="color:#a8a29e;">Tue-Sat 10am - 10pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-card">
+                    <h3 style="color:white; font-size:1.5rem; margin-bottom:1.5rem;">Order Inquiry</h3>
+                    <form onsubmit="event.preventDefault(); alert('Message sent!');">
+                        <div class="form-row form-group">
+                            <input type="text" class="form-input" placeholder="Name">
+                            <input type="email" class="form-input" placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-textarea" rows="4" placeholder="Message"></textarea>
+                        </div>
+                        <button class="btn btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><b style="color:white; font-size:1.5rem;">MEXICAN EXPRESS</b></div>
+            <div>
+                <div style="display:flex; gap:1rem;">
+                    <i data-lucide="instagram"></i> <i data-lucide="facebook"></i>
+                </div>
+            </div>
+            <div>&copy; 2026 Mexican Express</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
